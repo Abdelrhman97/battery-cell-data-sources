@@ -1,8 +1,6 @@
 # Battery cell data sources
 
-37 places to download real battery cell data, what each one actually contains, and what you can use it for. Every source name opens the source, and every test name opens the page where that source documents that test; `partial` means the source covers it for some cells or some conditions, not all.
-
-An empty image cell means the source has no mark of its own: it lives on a platform (Zenodo, Mendeley, GitHub, a journal), and that platform's icon would tell you nothing about the source.
+Places to get measured battery cell data: open measurement campaigns, ageing studies, and published parameter sets. Entries run from raw measurement data down to parameter sets someone has already fitted.
 
 | Source | Logo | Data types | Use it for |
 | --- | :---: | --- | --- |

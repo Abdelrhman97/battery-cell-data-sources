@@ -44,13 +44,12 @@ Places to get measured battery cell data: open measurement campaigns, ageing stu
 
 ## About
 
-Built and maintained by Abdelrhman Shaban, an automotive software engineer in Egypt who teaches Model-Based Design, battery modelling and battery management systems.
+Abdelrhman Shaban, an automotive software engineer in Egypt who works in Model-Based Design, battery modelling and battery management systems.
 
 OS-Academy is his engineering education brand. Its Arabic Model-Based Design diploma runs to 253 lectures across MATLAB, Simulink, Stateflow, Embedded Coder and a battery management system project, with more than 6,800 learners on Udemy.
 
 - Arabic channel: [@OS-Academy](https://www.youtube.com/@OS-Academy)
 - English channel: [@OS-AcademyEnglish](https://www.youtube.com/@OS-AcademyEnglish)
 
-This repository exists because students kept asking where to find real cell data for parameter estimation, and there was no single honest answer to point them at.
+Students kept asking where to find real cell data for parameter estimation. If a source is missing from this list, open an issue.
 
-If you have a source that belongs here, open an issue.
